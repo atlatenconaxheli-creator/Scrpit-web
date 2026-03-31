@@ -5,5 +5,5 @@ pages_build_output_dir = "dist"
 [[d1_databases]]
 binding = "FEEDBACK_DB"
 database_name = "wangzhan-feedback"
-database_id = "00000000-0000-0000-0000-000000000000"
-preview_database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "8fd0bed7-d650-4cc0-a32c-2b86b7887a8f"
+preview_database_id = "8fd0bed7-d650-4cc0-a32c-2b86b7887a8f"
